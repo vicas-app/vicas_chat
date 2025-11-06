@@ -1,0 +1,5 @@
+{
+  "name": "Modern Real-Time Chat App",
+  "description": "A modern, real-time chatting web application with a clean, responsive UI inspired by professional messaging dashboards. It features team and personal chats, media sharing, and a dark mode.",
+  "requestFramePermissions": []
+}
